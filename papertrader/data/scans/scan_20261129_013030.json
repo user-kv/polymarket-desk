@@ -1,0 +1,811 @@
+{
+  "scan_timestamp": "2026-11-29T01:30:30Z",
+  "test_mode": false,
+  "markets_found": 9,
+  "markets_priced": 9,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Los Angeles",
+        "station": "KLAX",
+        "question": "Will the highest temperature in Los Angeles be 59\u00b0F or below on November 30?",
+        "slug": "highest-temperature-in-los-angeles-on-november-30-2026-59forbelow",
+        "market_id": "7415751",
+        "end_date": "2026-11-30T12:00:00Z",
+        "end_dt": "2026-11-30 12:00:00+00:00",
+        "hours_left": 34.5,
+        "yes_token": "67939590754969818471179149508534566562630479876780495119816827634850959984619",
+        "no_token": "89368878818667962291585468110538681161388483030324562056727142356380718428072",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 59.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-01T11:00:00Z&hours=30",
+        "volume_num": 987.2540040000001,
+        "liquidity_num": 1175.29855,
+        "event_id": "1472429",
+        "event_slug": "highest-temperature-in-los-angeles-on-november-30-2026",
+        "ask_price": 0.01
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 68.26799999999999,
+        "ecmwf_mean_f": 68.85,
+        "combined_mean_f": 67.6354368932039,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -1.0,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.01,
+        "gfs_mean_f": 68.3,
+        "ecmwf_mean_f": 68.8,
+        "combined_mean_f": 67.6,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.010 edge=-1.0pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=68.3F ecmwf=68.8F diff=0.32C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,59.0] mean=67.6F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$20.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.010 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 2000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the lowest temperature in New York City be between 48-49\u00b0F on November 30?",
+        "slug": "lowest-temperature-in-nyc-on-november-30-2026-48-49f",
+        "market_id": "7414373",
+        "end_date": "2026-11-30T12:00:00Z",
+        "end_dt": "2026-11-30 12:00:00+00:00",
+        "hours_left": 34.5,
+        "yes_token": "26319862918703133283899981360601738366847457112992658414910743063724952284018",
+        "no_token": "66436109688537095844439775913667398500169222477016917095986799586105483784314",
+        "bucket_low_f": 48.0,
+        "bucket_high_f": 49.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-12-01T08:00:00Z&hours=30",
+        "volume_num": 97.991613,
+        "liquidity_num": 336.72544,
+        "event_id": "1471926",
+        "event_slug": "lowest-temperature-in-nyc-on-november-30-2026",
+        "ask_price": 0.168
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 43.754,
+        "ecmwf_mean_f": 41.63,
+        "combined_mean_f": 43.23776699029128,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok, min_ensemble_prob, nbm_member_consensus",
+        "edge_pct": -15.13,
+        "ensemble_prob": 0.0167,
+        "ask_price": 0.168,
+        "gfs_mean_f": 43.8,
+        "ecmwf_mean_f": 41.6,
+        "combined_mean_f": 43.2,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.017 ask=0.168 edge=-15.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.5 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=43.8F ecmwf=41.6F diff=1.18C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[48.0,49.0] mean=43.2F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$20.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.017 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.168 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.024 min=0.030"
+          ]
+        ],
+        "shares": 119.0476,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the lowest temperature in New York City be between 42-43\u00b0F on November 29?",
+        "slug": "lowest-temperature-in-nyc-on-november-29-2026-42-43f",
+        "market_id": "7388506",
+        "end_date": "2026-11-29T12:00:00Z",
+        "end_dt": "2026-11-29 12:00:00+00:00",
+        "hours_left": 10.5,
+        "yes_token": "59417120287942110127085194274388622666989756908331687860654430963030974742863",
+        "no_token": "70377682494230173037205054851714903344682157128349669900131051247112149159436",
+        "bucket_low_f": 42.0,
+        "bucket_high_f": 43.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-11-30T08:00:00Z&hours=30",
+        "volume_num": 923.5824470000001,
+        "liquidity_num": 275.094,
+        "event_id": "1467126",
+        "event_slug": "lowest-temperature-in-nyc-on-november-29-2026",
+        "ask_price": 0.12
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 43.466,
+        "ecmwf_mean_f": 39.11360000000001,
+        "combined_mean_f": 40.71514563106796,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, outside_mean_buffer, bankroll_ok",
+        "edge_pct": 21.07,
+        "ensemble_prob": 0.3307,
+        "ask_price": 0.12,
+        "gfs_mean_f": 43.5,
+        "ecmwf_mean_f": 39.1,
+        "combined_mean_f": 40.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.331 ask=0.120 edge=21.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.5 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=43.5F ecmwf=39.1F diff=2.42C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[42.0,43.0] mean=40.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$100.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.331 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.120 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.306 min=0.030"
+          ]
+        ],
+        "shares": 833.3333,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the highest temperature in Miami be 73\u00b0F or below on November 30?",
+        "slug": "highest-temperature-in-miami-on-november-30-2026-73forbelow",
+        "market_id": "7414745",
+        "end_date": "2026-11-30T12:00:00Z",
+        "end_dt": "2026-11-30 12:00:00+00:00",
+        "hours_left": 34.5,
+        "yes_token": "51588326948530503934440862112633565962106649452195437794909088014791358604365",
+        "no_token": "55799505307908487297041147257863107552442670188994667482947870999404399736087",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 73.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-01T08:00:00Z&hours=30",
+        "volume_num": 94.963004,
+        "liquidity_num": 1726.93377,
+        "event_id": "1471981",
+        "event_slug": "highest-temperature-in-miami-on-november-30-2026",
+        "ask_price": 0.001
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 82.48999999999998,
+        "ecmwf_mean_f": 81.0968,
+        "combined_mean_f": 81.73067961165049,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.1,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.001,
+        "gfs_mean_f": 82.5,
+        "ecmwf_mean_f": 81.1,
+        "combined_mean_f": 81.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.001 edge=-0.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=82.5F ecmwf=81.1F diff=0.77C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,73.0] mean=81.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$20.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.001 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 20000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the highest temperature in Miami be between 74-75\u00b0F on November 30?",
+        "slug": "highest-temperature-in-miami-on-november-30-2026-74-75f",
+        "market_id": "7414746",
+        "end_date": "2026-11-30T12:00:00Z",
+        "end_dt": "2026-11-30 12:00:00+00:00",
+        "hours_left": 34.5,
+        "yes_token": "77731600157355824584171215125503006908871311321353372959797308631764076806863",
+        "no_token": "34794421532797220395408110074280840770245333035255040184496827408487657778842",
+        "bucket_low_f": 74.0,
+        "bucket_high_f": 75.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-01T08:00:00Z&hours=30",
+        "volume_num": 94.95801,
+        "liquidity_num": 1432.47997,
+        "event_id": "1471981",
+        "event_slug": "highest-temperature-in-miami-on-november-30-2026",
+        "ask_price": 0.001
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 82.48999999999998,
+        "ecmwf_mean_f": 81.0968,
+        "combined_mean_f": 81.73067961165049,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": 0.73,
+        "ensemble_prob": 0.0083,
+        "ask_price": 0.001,
+        "gfs_mean_f": 82.5,
+        "ecmwf_mean_f": 81.1,
+        "combined_mean_f": 81.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.008 ask=0.001 edge=0.7pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=82.5F ecmwf=81.1F diff=0.77C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[74.0,75.0] mean=81.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$5.81 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.008 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.001 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.005 min=0.030"
+          ]
+        ],
+        "shares": 5809.6555,
+        "stake": 5.809655505505506,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the lowest temperature in Miami be between 60-61\u00b0F on November 29?",
+        "slug": "lowest-temperature-in-miami-on-november-29-2026-60-61f",
+        "market_id": "7388515",
+        "end_date": "2026-11-29T12:00:00Z",
+        "end_dt": "2026-11-29 12:00:00+00:00",
+        "hours_left": 10.5,
+        "yes_token": "32221705049434405301185378152918035770589356891119942069339471045521586923810",
+        "no_token": "45444391507686182747769321127941702353377462672901288033044457796044630144174",
+        "bucket_low_f": 60.0,
+        "bucket_high_f": 61.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-11-30T08:00:00Z&hours=30",
+        "volume_num": 9.2258,
+        "liquidity_num": 300.7548,
+        "event_id": "1467127",
+        "event_slug": "lowest-temperature-in-miami-on-november-29-2026",
+        "ask_price": 0.09
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 71.606,
+        "ecmwf_mean_f": 63.564799999999984,
+        "combined_mean_f": 65.32446601941747,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok, min_ensemble_prob, nbm_member_consensus",
+        "edge_pct": -6.03,
+        "ensemble_prob": 0.0297,
+        "ask_price": 0.09,
+        "gfs_mean_f": 71.6,
+        "ecmwf_mean_f": 63.6,
+        "combined_mean_f": 65.3,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.030 ask=0.090 edge=-6.0pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.5 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=71.6F ecmwf=63.6F diff=4.47C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[60.0,61.0] mean=65.3F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$20.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.030 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.090 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.029 min=0.030"
+          ]
+        ],
+        "shares": 222.2222,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "San Francisco",
+        "station": "KSFO",
+        "question": "Will the highest temperature in San Francisco be between 64-65\u00b0F on November 29?",
+        "slug": "highest-temperature-in-san-francisco-on-november-29-2026-64-65f",
+        "market_id": "7389622",
+        "end_date": "2026-11-29T12:00:00Z",
+        "end_dt": "2026-11-29 12:00:00+00:00",
+        "hours_left": 10.5,
+        "yes_token": "34240713672499150548956951903458338706890228946619617664439900416707650052566",
+        "no_token": "36052266327380327718877022302304361491480945440310038764632194246002485793194",
+        "bucket_low_f": 64.0,
+        "bucket_high_f": 65.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=raw&date=2026-11-30T11:00:00Z&hours=30",
+        "volume_num": 946.7563039999999,
+        "liquidity_num": 768.0736,
+        "event_id": "1467587",
+        "event_slug": "highest-temperature-in-san-francisco-on-november-29-2026",
+        "ask_price": 0.53
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 64.66000000000001,
+        "ecmwf_mean_f": 65.07759999999999,
+        "combined_mean_f": 64.45553398058252,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, outside_mean_buffer, bankroll_ok",
+        "edge_pct": 2.41,
+        "ensemble_prob": 0.5541,
+        "ask_price": 0.53,
+        "gfs_mean_f": 64.7,
+        "ecmwf_mean_f": 65.1,
+        "combined_mean_f": 64.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.554 ask=0.530 edge=2.4pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=64.7F ecmwf=65.1F diff=0.23C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[64.0,65.0] mean=64.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$40.65 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.554 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.530 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.568 min=0.030"
+          ]
+        ],
+        "shares": 76.6995,
+        "stake": 40.65074446806585,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Houston",
+        "station": "KHOU",
+        "question": "Will the highest temperature in Houston be between 76-77\u00b0F on November 29?",
+        "slug": "highest-temperature-in-houston-on-november-29-2026-76-77f",
+        "market_id": "7388698",
+        "end_date": "2026-11-29T12:00:00Z",
+        "end_dt": "2026-11-29 12:00:00+00:00",
+        "hours_left": 10.5,
+        "yes_token": "24754035283423223463115840355761078550372855287362751927126807173880299957807",
+        "no_token": "26460675559785335569328964803722076750417637437610531923227236313896689425196",
+        "bucket_low_f": 76.0,
+        "bucket_high_f": 77.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-11-30T09:00:00Z&hours=30",
+        "volume_num": 908.7845070000001,
+        "liquidity_num": 1826.7832,
+        "event_id": "1467179",
+        "event_slug": "highest-temperature-in-houston-on-november-29-2026",
+        "ask_price": 0.002
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 69.42800000000001,
+        "ecmwf_mean_f": 67.1468,
+        "combined_mean_f": 68.30233009708738,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": 0.63,
+        "ensemble_prob": 0.0083,
+        "ask_price": 0.002,
+        "gfs_mean_f": 69.4,
+        "ecmwf_mean_f": 67.1,
+        "combined_mean_f": 68.3,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.008 ask=0.002 edge=0.6pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.5 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=69.4F ecmwf=67.1F diff=1.27C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[76.0,77.0] mean=68.3F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$5.02 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.008 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.002 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.005 min=0.030"
+          ]
+        ],
+        "shares": 2511.2286,
+        "stake": 5.022457239478958,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Dallas",
+        "station": "KDAL",
+        "question": "Will the highest temperature in Dallas be between 52-53\u00b0F on November 30?",
+        "slug": "highest-temperature-in-dallas-on-november-30-2026-52-53f",
+        "market_id": "7414724",
+        "end_date": "2026-11-30T12:00:00Z",
+        "end_dt": "2026-11-30 12:00:00+00:00",
+        "hours_left": 34.5,
+        "yes_token": "88715154784244045023279730217151199972396473030311021969369808342544068899122",
+        "no_token": "47616469517638483354994145606116729097423352591497632209807786899396338890649",
+        "bucket_low_f": 52.0,
+        "bucket_high_f": 53.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KDAL&format=raw&date=2026-12-01T09:00:00Z&hours=30",
+        "volume_num": 89.975,
+        "liquidity_num": 1659.34609,
+        "event_id": "1471979",
+        "event_slug": "highest-temperature-in-dallas-on-november-30-2026",
+        "ask_price": 0.004
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 61.71599999999997,
+        "ecmwf_mean_f": 60.43560000000001,
+        "combined_mean_f": 60.66669902912626,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.4,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.004,
+        "gfs_mean_f": 61.7,
+        "ecmwf_mean_f": 60.4,
+        "combined_mean_f": 60.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.004 edge=-0.4pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=61.7F ecmwf=60.4F diff=0.71C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[52.0,53.0] mean=60.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$642.92 max=$633.15 exposure $642.92+$20.00 > $633.15"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.004 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 5000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
