@@ -236,3 +236,24 @@
 - rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
 - tags: forecast_miss,lost
 
+## LESSON 2026-11-30T14:15:02Z | category: atlanta | bet: highest-temperature-in-atlanta-on-november-29-2026-70-71f__2026-11-28T1000
+- outcome: WON
+- thesis: edge=6.5pt prob=0.0 ask=0.065
+- root_cause: Edge of 6pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+
+## LESSON 2026-11-30T14:15:02Z | category: atlanta | bet: highest-temperature-in-atlanta-on-november-29-2026-58-59f__2026-11-28T1830
+- outcome: WON
+- thesis: edge=11.43pt prob=0.0457 ask=0.16
+- root_cause: Edge of 11pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+
+## LESSON 2026-11-30T14:15:02Z | category: atlanta | bet: highest-temperature-in-atlanta-on-november-29-2026-64-65f__2026-11-28T2100
+- outcome: LOST
+- thesis: edge=15.67pt prob=0.2077 ask=0.051
+- root_cause: Actual high 60F missed bucket [64,65] by 4F — ensemble was confident but off.
+- rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
+- tags: forecast_miss,lost
+
