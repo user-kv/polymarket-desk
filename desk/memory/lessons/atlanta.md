@@ -257,3 +257,10 @@
 - rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
 - tags: forecast_miss,lost
 
+## LESSON 2026-12-01T14:15:02Z | category: atlanta | bet: highest-temperature-in-atlanta-on-november-30-2026-60-61f__2026-11-28T1830
+- outcome: WON
+- thesis: edge=23.69pt prob=0.0631 ask=0.3
+- root_cause: Edge of 24pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+

@@ -334,3 +334,10 @@
 - rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
 - tags: won,edge_confirmed
 
+## LESSON 2026-12-01T14:15:02Z | category: chicago | bet: highest-temperature-in-chicago-on-november-30-2026-42-43f__2026-11-29T0830
+- outcome: WON
+- thesis: edge=18.95pt prob=0.1605 ask=0.35
+- root_cause: Edge of 19pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+
