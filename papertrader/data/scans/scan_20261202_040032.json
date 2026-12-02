@@ -1,0 +1,544 @@
+{
+  "scan_timestamp": "2026-12-02T04:00:32Z",
+  "test_mode": false,
+  "markets_found": 6,
+  "markets_priced": 6,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Houston",
+        "station": "KHOU",
+        "question": "Will the highest temperature in Houston be between 72-73\u00b0F on December 2?",
+        "slug": "highest-temperature-in-houston-on-december-2-2026-72-73f",
+        "market_id": "7471150",
+        "end_date": "2026-12-02T12:00:00Z",
+        "end_dt": "2026-12-02 12:00:00+00:00",
+        "hours_left": 8.0,
+        "yes_token": "9969118920994070002672530037700885595083372392815841336420476691993367183255",
+        "no_token": "39143832180354883075036717683034526734809713122706613171861933481867110539383",
+        "bucket_low_f": 72.0,
+        "bucket_high_f": 73.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-12-03T09:00:00Z&hours=30",
+        "volume_num": 961.773751,
+        "liquidity_num": 1525.28028,
+        "event_id": "1482749",
+        "event_slug": "highest-temperature-in-houston-on-december-2-2026",
+        "ask_price": 0.038
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 73.36399999999999,
+        "ecmwf_mean_f": 72.75559999999999,
+        "combined_mean_f": 73.77485436893204,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "In mean buffer (edge 37.7pt would qualify but bucket straddles mean)",
+        "edge_pct": 37.72,
+        "ensemble_prob": 0.4152,
+        "ask_price": 0.038,
+        "gfs_mean_f": 73.4,
+        "ecmwf_mean_f": 72.8,
+        "combined_mean_f": 73.8,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.415 ask=0.038 edge=37.7pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=8.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=73.4F ecmwf=72.8F diff=0.34C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[72.0,73.0] mean=73.8F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$600.00 max=$666.82 exposure $600.00+$100.00 > $666.82"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.415 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.038 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.456 min=0.030"
+          ]
+        ],
+        "shares": 2631.5789,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Houston",
+        "station": "KHOU",
+        "question": "Will the highest temperature in Houston be 67\u00b0F or below on December 2?",
+        "slug": "highest-temperature-in-houston-on-december-2-2026-67forbelow",
+        "market_id": "7471147",
+        "end_date": "2026-12-02T12:00:00Z",
+        "end_dt": "2026-12-02 12:00:00+00:00",
+        "hours_left": 8.0,
+        "yes_token": "52398952476513360619521615890870584010499409155478069290711954373805571961583",
+        "no_token": "25475628595346189925051506536705589437147304234488639203539143078115256929927",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 67.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-12-03T09:00:00Z&hours=30",
+        "volume_num": 94.97,
+        "liquidity_num": 1068.86417,
+        "event_id": "1482749",
+        "event_slug": "highest-temperature-in-houston-on-december-2-2026",
+        "ask_price": 0.001
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 73.36399999999999,
+        "ecmwf_mean_f": 72.75559999999999,
+        "combined_mean_f": 73.77485436893204,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.1,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.001,
+        "gfs_mean_f": 73.4,
+        "ecmwf_mean_f": 72.8,
+        "combined_mean_f": 73.8,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.001 edge=-0.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=8.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=73.4F ecmwf=72.8F diff=0.34C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,67.0] mean=73.8F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$600.00 max=$666.82 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.001 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 20000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Houston",
+        "station": "KHOU",
+        "question": "Will the highest temperature in Houston be between 78-79\u00b0F on December 3?",
+        "slug": "highest-temperature-in-houston-on-december-3-2026-78-79f",
+        "market_id": "7498529",
+        "end_date": "2026-12-03T12:00:00Z",
+        "end_dt": "2026-12-03 12:00:00+00:00",
+        "hours_left": 32.0,
+        "yes_token": "1044084523206238558979592787825278407920527156094644660622924282331387659264",
+        "no_token": "1044084523206238558979592787825278407920527156094644660622924282331387659265",
+        "bucket_low_f": 78.0,
+        "bucket_high_f": 79.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2026-12-04T09:00:00Z&hours=30",
+        "volume_num": 931.481749,
+        "liquidity_num": 182.4485,
+        "event_id": "1488564",
+        "event_slug": "highest-temperature-in-houston-on-december-3-2026",
+        "ask_price": 0.225
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 81.356,
+        "ecmwf_mean_f": 76.79839999999997,
+        "combined_mean_f": 78.52038834951453,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, outside_mean_buffer",
+        "edge_pct": 0.18,
+        "ensemble_prob": 0.2268,
+        "ask_price": 0.225,
+        "gfs_mean_f": 81.4,
+        "ecmwf_mean_f": 76.8,
+        "combined_mean_f": 78.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.227 ask=0.225 edge=0.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=32.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=81.4F ecmwf=76.8F diff=2.53C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[78.0,79.0] mean=78.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$600.00 max=$666.82 "
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.227 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.225 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.252 min=0.030"
+          ]
+        ],
+        "shares": 22.2222,
+        "stake": 5.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Austin",
+        "station": "KAUS",
+        "question": "Will the highest temperature in Austin be between 72-73\u00b0F on December 3?",
+        "slug": "highest-temperature-in-austin-on-december-3-2026-72-73f",
+        "market_id": "7498515",
+        "end_date": "2026-12-03T12:00:00Z",
+        "end_dt": "2026-12-03 12:00:00+00:00",
+        "hours_left": 32.0,
+        "yes_token": "1001424185205177253974711829548478559269807700841051600650670739806952096000",
+        "no_token": "1001424185205177253974711829548478559269807700841051600650670739806952096001",
+        "bucket_low_f": 72.0,
+        "bucket_high_f": 73.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-12-04T09:00:00Z&hours=30",
+        "volume_num": 93.26909599999999,
+        "liquidity_num": 553.71307,
+        "event_id": "1488563",
+        "event_slug": "highest-temperature-in-austin-on-december-3-2026",
+        "ask_price": 0.106
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 78.18,
+        "ecmwf_mean_f": 80.49240000000002,
+        "combined_mean_f": 78.41184466019418,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, min_ensemble_prob",
+        "edge_pct": -3.45,
+        "ensemble_prob": 0.0715,
+        "ask_price": 0.106,
+        "gfs_mean_f": 78.2,
+        "ecmwf_mean_f": 80.5,
+        "combined_mean_f": 78.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.071 ask=0.106 edge=-3.5pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=32.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=78.2F ecmwf=80.5F diff=1.28C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[72.0,73.0] mean=78.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$600.00 max=$666.82 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.071 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.106 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.063 min=0.030"
+          ]
+        ],
+        "shares": 188.6792,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Dallas",
+        "station": "KDAL",
+        "question": "Will the highest temperature in Dallas be between 78-79\u00b0F on December 3?",
+        "slug": "highest-temperature-in-dallas-on-december-3-2026-78-79f",
+        "market_id": "7498479",
+        "end_date": "2026-12-03T12:00:00Z",
+        "end_dt": "2026-12-03 12:00:00+00:00",
+        "hours_left": 32.0,
+        "yes_token": "1253116437748037898020122021922728348409332340812566548846811216953531697408",
+        "no_token": "1253116437748037898020122021922728348409332340812566548846811216953531697409",
+        "bucket_low_f": 78.0,
+        "bucket_high_f": 79.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KDAL&format=raw&date=2026-12-04T09:00:00Z&hours=30",
+        "volume_num": 93.0,
+        "liquidity_num": 495.8814,
+        "event_id": "1488551",
+        "event_slug": "highest-temperature-in-dallas-on-december-3-2026",
+        "ask_price": 0.001
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 71.40000000000002,
+        "ecmwf_mean_f": 74.50559999999999,
+        "combined_mean_f": 71.40844660194175,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, bankroll_ok, min_ensemble_prob, min_ask_for_yes",
+        "edge_pct": 9.88,
+        "ensemble_prob": 0.0998,
+        "ask_price": 0.001,
+        "gfs_mean_f": 71.4,
+        "ecmwf_mean_f": 74.5,
+        "combined_mean_f": 71.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.100 ask=0.001 edge=9.9pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=32.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=71.4F ecmwf=74.5F diff=1.73C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[78.0,79.0] mean=71.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$600.00 max=$666.82 exposure $600.00+$82.47 > $666.82"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.100 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.001 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.053 min=0.030"
+          ]
+        ],
+        "shares": 82465.6558,
+        "stake": 82.46565577893779,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the highest temperature in New York City be between 54-55\u00b0F on December 3?",
+        "slug": "highest-temperature-in-nyc-on-december-3-2026-54-55f",
+        "market_id": "7498359",
+        "end_date": "2026-12-03T12:00:00Z",
+        "end_dt": "2026-12-03 12:00:00+00:00",
+        "hours_left": 32.0,
+        "yes_token": "1220479850563324681143056637185262090229690573264051278316791827188865303808",
+        "no_token": "1220479850563324681143056637185262090229690573264051278316791827188865303809",
+        "bucket_low_f": 54.0,
+        "bucket_high_f": 55.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-12-04T08:00:00Z&hours=30",
+        "volume_num": 914.4322550000002,
+        "liquidity_num": 445.5836,
+        "event_id": "1488548",
+        "event_slug": "highest-temperature-in-nyc-on-december-3-2026",
+        "ask_price": 0.15
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 53.66000000000001,
+        "ecmwf_mean_f": 51.86120000000002,
+        "combined_mean_f": 53.39203883495145,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "In mean buffer (edge 28.2pt would qualify but bucket straddles mean)",
+        "edge_pct": 28.24,
+        "ensemble_prob": 0.4324,
+        "ask_price": 0.15,
+        "gfs_mean_f": 53.7,
+        "ecmwf_mean_f": 51.9,
+        "combined_mean_f": 53.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.432 ask=0.150 edge=28.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=32.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=53.7F ecmwf=51.9F diff=1.00C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[54.0,55.0] mean=53.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$600.00 max=$666.82 exposure $600.00+$100.00 > $666.82"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.432 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.150 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.432 min=0.030"
+          ]
+        ],
+        "shares": 666.6667,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
