@@ -264,3 +264,10 @@
 - rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
 - tags: won,edge_confirmed
 
+## LESSON 2026-12-07T14:15:02Z | category: atlanta | bet: highest-temperature-in-atlanta-on-december-6-2026-70-71f__2026-12-06T1130
+- outcome: LOST
+- thesis: edge=10.18pt prob=0.1678 ask=0.066
+- root_cause: Actual high 72F missed bucket [70,71] by 1F — ensemble was confident but off.
+- rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
+- tags: forecast_miss,lost
+
