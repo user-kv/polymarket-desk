@@ -1,0 +1,722 @@
+{
+  "scan_timestamp": "2026-12-08T02:00:29Z",
+  "test_mode": false,
+  "markets_found": 8,
+  "markets_priced": 8,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the highest temperature in Miami be between 86-87\u00b0F on December 9?",
+        "slug": "highest-temperature-in-miami-on-december-9-2026-86-87f",
+        "market_id": "7652664",
+        "end_date": "2026-12-09T12:00:00Z",
+        "end_dt": "2026-12-09 12:00:00+00:00",
+        "hours_left": 34.0,
+        "yes_token": "1055960888240748728250903236361960948067246965269815077227094486377201403392",
+        "no_token": "1055960888240748728250903236361960948067246965269815077227094486377201403393",
+        "bucket_low_f": 86.0,
+        "bucket_high_f": 87.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-10T08:00:00Z&hours=30",
+        "volume_num": 994.164764,
+        "liquidity_num": 1264.9333,
+        "event_id": "1521556",
+        "event_slug": "highest-temperature-in-miami-on-december-9-2026",
+        "ask_price": 0.11
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 81.692,
+        "ecmwf_mean_f": 81.34520000000002,
+        "combined_mean_f": 82.62368932038835,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob",
+        "edge_pct": 0.41,
+        "ensemble_prob": 0.1141,
+        "ask_price": 0.11,
+        "gfs_mean_f": 81.7,
+        "ecmwf_mean_f": 81.3,
+        "combined_mean_f": 82.6,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.114 ask=0.110 edge=0.4pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=81.7F ecmwf=81.3F diff=0.19C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[86.0,87.0] mean=82.6F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$5.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.114 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.110 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.068 min=0.030"
+          ]
+        ],
+        "shares": 45.4545,
+        "stake": 5.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the lowest temperature in Miami be between 70-71\u00b0F on December 9?",
+        "slug": "lowest-temperature-in-miami-on-december-9-2026-70-71f",
+        "market_id": "7652461",
+        "end_date": "2026-12-09T12:00:00Z",
+        "end_dt": "2026-12-09 12:00:00+00:00",
+        "hours_left": 34.0,
+        "yes_token": "1066211416065685404576162670111465403121041538174652198762939350877093233408",
+        "no_token": "1066211416065685404576162670111465403121041538174652198762939350877093233409",
+        "bucket_low_f": 70.0,
+        "bucket_high_f": 71.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-10T08:00:00Z&hours=30",
+        "volume_num": 97.655552,
+        "liquidity_num": 314.0872,
+        "event_id": "1521493",
+        "event_slug": "lowest-temperature-in-miami-on-december-9-2026",
+        "ask_price": 0.21
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 76.058,
+        "ecmwf_mean_f": 70.322,
+        "combined_mean_f": 72.4204854368932,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, outside_mean_buffer, bankroll_ok",
+        "edge_pct": 10.02,
+        "ensemble_prob": 0.3102,
+        "ask_price": 0.21,
+        "gfs_mean_f": 76.1,
+        "ecmwf_mean_f": 70.3,
+        "combined_mean_f": 72.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.310 ask=0.210 edge=10.0pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=76.1F ecmwf=70.3F diff=3.19C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            false,
+            "bucket=[70.0,71.0] mean=72.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$100.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.310 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.210 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.354 min=0.030"
+          ]
+        ],
+        "shares": 476.1905,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the lowest temperature in Miami be between 78-79\u00b0F on December 8?",
+        "slug": "lowest-temperature-in-miami-on-december-8-2026-78-79f",
+        "market_id": "7627817",
+        "end_date": "2026-12-08T12:00:00Z",
+        "end_dt": "2026-12-08 12:00:00+00:00",
+        "hours_left": 10.0,
+        "yes_token": "1281367887865691337519628539020708293706474885147257671327230531749273405184",
+        "no_token": "1281367887865691337519628539020708293706474885147257671327230531749273405185",
+        "bucket_low_f": 78.0,
+        "bucket_high_f": 79.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-09T08:00:00Z&hours=30",
+        "volume_num": 9.414866,
+        "liquidity_num": 208.07483,
+        "event_id": "1515809",
+        "event_slug": "lowest-temperature-in-miami-on-december-8-2026",
+        "ask_price": 0.021
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 76.604,
+        "ecmwf_mean_f": 71.12839999999998,
+        "combined_mean_f": 72.67563106796116,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -1.54,
+        "ensemble_prob": 0.0056,
+        "ask_price": 0.021,
+        "gfs_mean_f": 76.6,
+        "ecmwf_mean_f": 71.1,
+        "combined_mean_f": 72.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.006 ask=0.021 edge=-1.5pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=76.6F ecmwf=71.1F diff=3.04C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[78.0,79.0] mean=72.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$20.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.006 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.021 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.005 min=0.030"
+          ]
+        ],
+        "shares": 952.381,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Austin",
+        "station": "KAUS",
+        "question": "Will the highest temperature in Austin be between 64-65\u00b0F on December 9?",
+        "slug": "highest-temperature-in-austin-on-december-9-2026-64-65f",
+        "market_id": "7652688",
+        "end_date": "2026-12-09T12:00:00Z",
+        "end_dt": "2026-12-09 12:00:00+00:00",
+        "hours_left": 34.0,
+        "yes_token": "1206689125396081587657557811015761002824472226114891807778294965268545275904",
+        "no_token": "1206689125396081587657557811015761002824472226114891807778294965268545275905",
+        "bucket_low_f": 64.0,
+        "bucket_high_f": 65.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-12-10T09:00:00Z&hours=30",
+        "volume_num": 971.130168,
+        "liquidity_num": 454.8697,
+        "event_id": "1521558",
+        "event_slug": "highest-temperature-in-austin-on-december-9-2026",
+        "ask_price": 0.26
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 62.842,
+        "ecmwf_mean_f": 63.31840000000001,
+        "combined_mean_f": 61.42378640776699,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, bankroll_ok, min_ensemble_prob",
+        "edge_pct": -15.42,
+        "ensemble_prob": 0.1058,
+        "ask_price": 0.26,
+        "gfs_mean_f": 62.8,
+        "ecmwf_mean_f": 63.3,
+        "combined_mean_f": 61.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.106 ask=0.260 edge=-15.4pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=62.8F ecmwf=63.3F diff=0.26C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[64.0,65.0] mean=61.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$20.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.106 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.260 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.107 min=0.030"
+          ]
+        ],
+        "shares": 76.9231,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Austin",
+        "station": "KAUS",
+        "question": "Will the highest temperature in Austin be between 60-61\u00b0F on December 8?",
+        "slug": "highest-temperature-in-austin-on-december-8-2026-60-61f",
+        "market_id": "7628095",
+        "end_date": "2026-12-08T12:00:00Z",
+        "end_dt": "2026-12-08 12:00:00+00:00",
+        "hours_left": 10.0,
+        "yes_token": "1312095143057885333305347978515206106715346721975545181171295518262149776896",
+        "no_token": "1312095143057885333305347978515206106715346721975545181171295518262149776897",
+        "bucket_low_f": 60.0,
+        "bucket_high_f": 61.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-12-09T09:00:00Z&hours=30",
+        "volume_num": 966.538102,
+        "liquidity_num": 1675.35601,
+        "event_id": "1515866",
+        "event_slug": "highest-temperature-in-austin-on-december-8-2026",
+        "ask_price": 0.031
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 60.36399999999999,
+        "ecmwf_mean_f": 57.205599999999976,
+        "combined_mean_f": 57.25844660194172,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, bankroll_ok, min_ask_for_yes",
+        "edge_pct": 12.95,
+        "ensemble_prob": 0.1605,
+        "ask_price": 0.031,
+        "gfs_mean_f": 60.4,
+        "ecmwf_mean_f": 57.2,
+        "combined_mean_f": 57.3,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.160 ask=0.031 edge=12.9pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=60.4F ecmwf=57.2F diff=1.75C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[60.0,61.0] mean=57.3F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$100.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.160 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.031 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.146 min=0.030"
+          ]
+        ],
+        "shares": 3225.8065,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the highest temperature in New York City be between 54-55\u00b0F on December 8?",
+        "slug": "highest-temperature-in-nyc-on-december-8-2026-54-55f",
+        "market_id": "7627894",
+        "end_date": "2026-12-08T12:00:00Z",
+        "end_dt": "2026-12-08 12:00:00+00:00",
+        "hours_left": 10.0,
+        "yes_token": "1069932677670451015203923314054868530772842197637397053268048071191531882496",
+        "no_token": "1069932677670451015203923314054868530772842197637397053268048071191531882497",
+        "bucket_low_f": 54.0,
+        "bucket_high_f": 55.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-12-09T08:00:00Z&hours=30",
+        "volume_num": 910.279,
+        "liquidity_num": 1689.19978,
+        "event_id": "1515851",
+        "event_slug": "highest-temperature-in-nyc-on-december-8-2026",
+        "ask_price": 0.002
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 47.6,
+        "ecmwf_mean_f": 45.67639999999999,
+        "combined_mean_f": 47.077184466019425,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.2,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.002,
+        "gfs_mean_f": 47.6,
+        "ecmwf_mean_f": 45.7,
+        "combined_mean_f": 47.1,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.002 edge=-0.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=10.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=47.6F ecmwf=45.7F diff=1.07C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[54.0,55.0] mean=47.1F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$20.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.002 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 10000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Denver",
+        "station": "KBKF",
+        "question": "Will the highest temperature in Denver be between 42-43\u00b0F on December 9?",
+        "slug": "highest-temperature-in-denver-on-december-9-2026-42-43f",
+        "market_id": "7653648",
+        "end_date": "2026-12-09T12:00:00Z",
+        "end_dt": "2026-12-09 12:00:00+00:00",
+        "hours_left": 34.0,
+        "yes_token": "1319483846624923275489888508341127602686812532793930941531792497976381801472",
+        "no_token": "1319483846624923275489888508341127602686812532793930941531792497976381801473",
+        "bucket_low_f": 42.0,
+        "bucket_high_f": 43.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KDEN&format=raw&date=2026-12-10T10:00:00Z&hours=30",
+        "volume_num": 9.067409,
+        "liquidity_num": 549.4152,
+        "event_id": "1522042",
+        "event_slug": "highest-temperature-in-denver-on-december-9-2026",
+        "ask_price": 0.11
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 47.83800000000001,
+        "ecmwf_mean_f": 42.709199999999996,
+        "combined_mean_f": 45.519611650485416,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, bankroll_ok",
+        "edge_pct": 19.85,
+        "ensemble_prob": 0.3085,
+        "ask_price": 0.11,
+        "gfs_mean_f": 47.8,
+        "ecmwf_mean_f": 42.7,
+        "combined_mean_f": 45.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.309 ask=0.110 edge=19.9pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=47.8F ecmwf=42.7F diff=2.85C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[42.0,43.0] mean=45.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$100.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.309 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.110 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.199 min=0.030"
+          ]
+        ],
+        "shares": 909.0909,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Los Angeles",
+        "station": "KLAX",
+        "question": "Will the highest temperature in Los Angeles be between 76-77\u00b0F on December 9?",
+        "slug": "highest-temperature-in-los-angeles-on-december-9-2026-76-77f",
+        "market_id": "7653662",
+        "end_date": "2026-12-09T12:00:00Z",
+        "end_dt": "2026-12-09 12:00:00+00:00",
+        "hours_left": 34.0,
+        "yes_token": "910500449526797933997364466746920858118614943008427958297919955448268588800",
+        "no_token": "910500449526797933997364466746920858118614943008427958297919955448268588801",
+        "bucket_low_f": 76.0,
+        "bucket_high_f": 77.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLAX&format=raw&date=2026-12-10T11:00:00Z&hours=30",
+        "volume_num": 883.669284,
+        "liquidity_num": 570.9688,
+        "event_id": "1522043",
+        "event_slug": "highest-temperature-in-los-angeles-on-december-9-2026",
+        "ask_price": 0.55
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 72.14599999999999,
+        "ecmwf_mean_f": 67.55720000000001,
+        "combined_mean_f": 72.38378640776699,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, bankroll_ok",
+        "edge_pct": -36.97,
+        "ensemble_prob": 0.1803,
+        "ask_price": 0.55,
+        "gfs_mean_f": 72.1,
+        "ecmwf_mean_f": 67.6,
+        "combined_mean_f": 72.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.180 ask=0.550 edge=-37.0pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=34.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=72.1F ecmwf=67.6F diff=2.55C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[76.0,77.0] mean=72.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            false,
+            "dup=False exposure=$700.00 max=$685.65 exposure $700.00+$20.00 > $685.65"
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.180 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.550 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.160 min=0.030"
+          ]
+        ],
+        "shares": 36.3636,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
