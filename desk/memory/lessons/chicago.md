@@ -383,3 +383,10 @@
 - rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
 - tags: won,edge_confirmed
 
+## LESSON 2026-12-14T14:15:02Z | category: chicago | bet: highest-temperature-in-chicago-on-december-13-2026-48-49f__2026-12-11T1900
+- outcome: LOST
+- thesis: edge=6.63pt prob=0.1563 ask=0.09
+- root_cause: Actual high 41F missed bucket [48,49] by 7F — ensemble was confident but off.
+- rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
+- tags: forecast_miss,lost
+

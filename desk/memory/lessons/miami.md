@@ -292,3 +292,10 @@
 - rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
 - tags: won,edge_confirmed
 
+## LESSON 2026-12-14T14:15:02Z | category: miami | bet: lowest-temperature-in-miami-on-december-13-2026-76-77f__2026-12-11T2230
+- outcome: WON
+- thesis: edge=10.33pt prob=0.1767 ask=0.28
+- root_cause: Edge of 10pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+
