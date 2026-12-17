@@ -250,3 +250,10 @@
 - rule: Widen the mean-buffer near steep parts of the day's temperature distribution; confident ensembles still miss tails.
 - tags: forecast_miss,lost
 
+## LESSON 2026-12-17T14:15:02Z | category: austin | bet: highest-temperature-in-austin-on-december-16-2026-68-69f__2026-12-14T1900
+- outcome: WON
+- thesis: edge=20.67pt prob=0.0333 ask=0.24
+- root_cause: Edge of 21pt converted as expected.
+- rule: Edges with model agreement and short lead remain the core repeatable source of value; keep sizing disciplined.
+- tags: won,edge_confirmed
+
