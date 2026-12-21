@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-21T04:30:19Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "San Francisco",
+        "station": "KSFO",
+        "question": "Will the highest temperature in San Francisco be 62\u00b0F or higher on December 22?",
+        "slug": "highest-temperature-in-san-francisco-on-december-22-2026-62forhigher",
+        "market_id": "7938302",
+        "end_date": "2026-12-22T12:00:00Z",
+        "end_dt": "2026-12-22 12:00:00+00:00",
+        "hours_left": 31.5,
+        "yes_token": "1348287866839097109327178412015384616709496954176980874573021138291213208064",
+        "no_token": "1348287866839097109327178412015384616709496954176980874573021138291213208065",
+        "bucket_low_f": 62.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=raw&date=2026-12-23T11:00:00Z&hours=30",
+        "volume_num": 97.205,
+        "liquidity_num": 876.508875,
+        "event_id": "1591043",
+        "event_slug": "highest-temperature-in-san-francisco-on-december-22-2026",
+        "ask_price": 0.012
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 51.914,
+        "ecmwf_mean_f": 52.6352,
+        "combined_mean_f": 53.662912621359176,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -1.2,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.012,
+        "gfs_mean_f": 51.9,
+        "ecmwf_mean_f": 52.6,
+        "combined_mean_f": 53.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.012 edge=-1.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=31.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=51.9F ecmwf=52.6F diff=0.40C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[62.0,999.0] mean=53.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$952.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.012 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 1666.6667,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
