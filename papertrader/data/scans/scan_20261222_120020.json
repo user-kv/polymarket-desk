@@ -1,0 +1,188 @@
+{
+  "scan_timestamp": "2026-12-22T12:00:20Z",
+  "test_mode": false,
+  "markets_found": 2,
+  "markets_priced": 2,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "San Francisco",
+        "station": "KSFO",
+        "question": "Will the highest temperature in San Francisco be 62\u00b0F or higher on December 23?",
+        "slug": "highest-temperature-in-san-francisco-on-december-23-2026-62forhigher",
+        "market_id": "7961165",
+        "end_date": "2026-12-23T12:00:00Z",
+        "end_dt": "2026-12-23 12:00:00+00:00",
+        "hours_left": 24.0,
+        "yes_token": "1227455869040868709862104196960203470826304231230550266433535451616293947904",
+        "no_token": "1227455869040868709862104196960203470826304231230550266433535451616293947905",
+        "bucket_low_f": 62.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=raw&date=2026-12-24T11:00:00Z&hours=30",
+        "volume_num": 94.856,
+        "liquidity_num": 1332.942008,
+        "event_id": "1596120",
+        "event_slug": "highest-temperature-in-san-francisco-on-december-23-2026",
+        "ask_price": 0.006
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 55.35799999999999,
+        "ecmwf_mean_f": 52.905199999999994,
+        "combined_mean_f": 54.22475728155332,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.6,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.006,
+        "gfs_mean_f": 55.4,
+        "ecmwf_mean_f": 52.9,
+        "combined_mean_f": 54.2,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.006 edge=-0.6pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=24.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=55.4F ecmwf=52.9F diff=1.36C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[62.0,999.0] mean=54.2F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$100.00 max=$932.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.006 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 3333.3333,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    },
+    {
+      "market": {
+        "city": "Chicago",
+        "station": "KORD",
+        "question": "Will the highest temperature in Chicago be 42\u00b0F or higher on December 24?",
+        "slug": "highest-temperature-in-chicago-on-december-24-2026-42forhigher",
+        "market_id": "7980201",
+        "end_date": "2026-12-24T12:00:00Z",
+        "end_dt": "2026-12-24 12:00:00+00:00",
+        "hours_left": 48.0,
+        "yes_token": "1059598090286025346513984388587025660031355857850407062731450221499764443648",
+        "no_token": "1059598090286025346513984388587025660031355857850407062731450221499764443649",
+        "bucket_low_f": 42.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KORD&format=raw&date=2026-12-25T09:00:00Z&hours=30",
+        "volume_num": 90.11,
+        "liquidity_num": 770.64608,
+        "event_id": "1600785",
+        "event_slug": "highest-temperature-in-chicago-on-december-24-2026",
+        "ask_price": 0.025
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 31.246000000000006,
+        "ecmwf_mean_f": 31.022800000000004,
+        "combined_mean_f": 29.897572815533998,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": 1.05,
+        "ensemble_prob": 0.0355,
+        "ask_price": 0.025,
+        "gfs_mean_f": 31.2,
+        "ecmwf_mean_f": 31.0,
+        "combined_mean_f": 29.9,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.036 ask=0.025 edge=1.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=48.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=31.2F ecmwf=31.0F diff=0.12C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[42.0,999.0] mean=29.9F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$100.00 max=$932.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.036 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.025 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.024 min=0.030"
+          ]
+        ],
+        "shares": 504.1798,
+        "stake": 12.604494659859995,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
