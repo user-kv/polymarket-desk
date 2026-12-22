@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-22T12:30:16Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Dallas",
+        "station": "KDAL",
+        "question": "Will the highest temperature in Dallas be 41\u00b0F or below on December 24?",
+        "slug": "highest-temperature-in-dallas-on-december-24-2026-41forbelow",
+        "market_id": "7980158",
+        "end_date": "2026-12-24T12:00:00Z",
+        "end_dt": "2026-12-24 12:00:00+00:00",
+        "hours_left": 47.5,
+        "yes_token": "1320007212383875915156474200469286385519151728830538776965469059522968420352",
+        "no_token": "1320007212383875915156474200469286385519151728830538776965469059522968420353",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 41.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KDAL&format=raw&date=2026-12-25T09:00:00Z&hours=30",
+        "volume_num": 91.73,
+        "liquidity_num": 374.93492,
+        "event_id": "1600782",
+        "event_slug": "highest-temperature-in-dallas-on-december-24-2026",
+        "ask_price": 0.022
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 50.43400000000002,
+        "ecmwf_mean_f": 48.99039999999998,
+        "combined_mean_f": 48.628058252427195,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -2.2,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.022,
+        "gfs_mean_f": 50.4,
+        "ecmwf_mean_f": 49.0,
+        "combined_mean_f": 48.6,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.022 edge=-2.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=47.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=50.4F ecmwf=49.0F diff=0.80C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,41.0] mean=48.6F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$100.00 max=$932.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.022 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 909.0909,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
