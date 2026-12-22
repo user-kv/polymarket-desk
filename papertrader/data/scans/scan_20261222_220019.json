@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-22T22:00:19Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Seattle",
+        "station": "KSEA",
+        "question": "Will the highest temperature in Seattle be 31\u00b0F or below on December 23?",
+        "slug": "highest-temperature-in-seattle-on-december-23-2026-31forbelow",
+        "market_id": "7961122",
+        "end_date": "2026-12-23T12:00:00Z",
+        "end_dt": "2026-12-23 12:00:00+00:00",
+        "hours_left": 14.0,
+        "yes_token": "1105469637473083955858962552472070055295323466730032451168303852421010948096",
+        "no_token": "1105469637473083955858962552472070055295323466730032451168303852421010948097",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 31.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSEA&format=raw&date=2026-12-24T11:00:00Z&hours=30",
+        "volume_num": 90.58,
+        "liquidity_num": 1833.75554,
+        "event_id": "1596117",
+        "event_slug": "highest-temperature-in-seattle-on-december-23-2026",
+        "ask_price": 0.004
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 42.04999999999999,
+        "ecmwf_mean_f": 40.21880000000001,
+        "combined_mean_f": 41.49019417475728,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.4,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.004,
+        "gfs_mean_f": 42.0,
+        "ecmwf_mean_f": 40.2,
+        "combined_mean_f": 41.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.004 edge=-0.4pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=14.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=42.0F ecmwf=40.2F diff=1.02C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,31.0] mean=41.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$100.00 max=$932.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.004 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 5000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
