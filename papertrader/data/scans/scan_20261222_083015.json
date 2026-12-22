@@ -1,0 +1,100 @@
+{
+  "scan_timestamp": "2026-12-22T08:30:15Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 1,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Denver",
+        "station": "KBKF",
+        "question": "Will the highest temperature in Denver be 27\u00b0F or below on December 22?",
+        "slug": "highest-temperature-in-denver-on-december-22-2026-27forbelow",
+        "market_id": "7938270",
+        "end_date": "2026-12-22T12:00:00Z",
+        "end_dt": "2026-12-22 12:00:00+00:00",
+        "hours_left": 3.5,
+        "yes_token": "1288366857907505631324058216249038073152871393446942299746346942348564365312",
+        "no_token": "1288366857907505631324058216249038073152871393446942299746346942348564365313",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 27.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KDEN&format=raw&date=2026-12-23T10:00:00Z&hours=30",
+        "volume_num": 969.943377,
+        "liquidity_num": 586.03985,
+        "event_id": "1591041",
+        "event_slug": "highest-temperature-in-denver-on-december-22-2026",
+        "ask_price": 0.109
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 36.407999999999994,
+        "ecmwf_mean_f": 34.82279999999999,
+        "combined_mean_f": 34.654368932038835,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "BET",
+        "reason": "NO-side: ask=0.109 > prob=0.000+thr (no_edge=10.9pt, cheap longshot)",
+        "edge_pct": 10.9,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.109,
+        "gfs_mean_f": 36.4,
+        "ecmwf_mean_f": 34.8,
+        "combined_mean_f": 34.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.109 edge=-10.9pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=3.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=36.4F ecmwf=34.8F diff=0.88C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,27.0] mean=34.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$952.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.109 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 112.2334,
+        "stake": 100.0,
+        "side": "NO",
+        "no_entry_price": 0.891,
+        "brain": null
+      }
+    }
+  ]
+}
