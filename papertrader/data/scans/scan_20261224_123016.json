@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-24T12:30:16Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Austin",
+        "station": "KAUS",
+        "question": "Will the highest temperature in Austin be 82\u00b0F or higher on December 26?",
+        "slug": "highest-temperature-in-austin-on-december-26-2026-82forhigher",
+        "market_id": "8021389",
+        "end_date": "2026-12-26T12:00:00Z",
+        "end_dt": "2026-12-26 12:00:00+00:00",
+        "hours_left": 47.5,
+        "yes_token": "1089870021344259360096056957831053323372873441488631984434998559599017069056",
+        "no_token": "1089870021344259360096056957831053323372873441488631984434998559599017069057",
+        "bucket_low_f": 82.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KAUS&format=raw&date=2026-12-27T09:00:00Z&hours=30",
+        "volume_num": 95.04,
+        "liquidity_num": 364.688,
+        "event_id": "1610915",
+        "event_slug": "highest-temperature-in-austin-on-december-26-2026",
+        "ask_price": 0.025
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 70.39,
+        "ecmwf_mean_f": 71.72440000000002,
+        "combined_mean_f": 70.87378640776699,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -2.5,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.025,
+        "gfs_mean_f": 70.4,
+        "ecmwf_mean_f": 71.7,
+        "combined_mean_f": 70.9,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.025 edge=-2.5pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=47.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=70.4F ecmwf=71.7F diff=0.74C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[82.0,999.0] mean=70.9F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$954.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.025 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 800.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
