@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-26T04:30:19Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Atlanta",
+        "station": "KATL",
+        "question": "Will the highest temperature in Atlanta be 41\u00b0F or below on December 27?",
+        "slug": "highest-temperature-in-atlanta-on-december-27-2026-41forbelow",
+        "market_id": "8032600",
+        "end_date": "2026-12-27T12:00:00Z",
+        "end_dt": "2026-12-27 12:00:00+00:00",
+        "hours_left": 31.5,
+        "yes_token": "1243054042896836608506816370212294367512515573836783067194320700524655017984",
+        "no_token": "1243054042896836608506816370212294367512515573836783067194320700524655017985",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 41.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KATL&format=raw&date=2026-12-28T08:00:00Z&hours=30",
+        "volume_num": 95.533637,
+        "liquidity_num": 798.53173,
+        "event_id": "1615042",
+        "event_slug": "highest-temperature-in-atlanta-on-december-27-2026",
+        "ask_price": 0.056
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 47.506,
+        "ecmwf_mean_f": 46.617999999999995,
+        "combined_mean_f": 46.201553398058266,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, nbm_member_consensus",
+        "edge_pct": -3.11,
+        "ensemble_prob": 0.0249,
+        "ask_price": 0.056,
+        "gfs_mean_f": 47.5,
+        "ecmwf_mean_f": 46.6,
+        "combined_mean_f": 46.2,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.025 ask=0.056 edge=-3.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=31.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=47.5F ecmwf=46.6F diff=0.49C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,41.0] mean=46.2F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$954.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.025 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.056 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.024 min=0.030"
+          ]
+        ],
+        "shares": 357.1429,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
