@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-28T05:00:18Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the highest temperature in Miami be 63\u00b0F or below on December 29?",
+        "slug": "highest-temperature-in-miami-on-december-29-2026-63forbelow",
+        "market_id": "8068311",
+        "end_date": "2026-12-29T12:00:00Z",
+        "end_dt": "2026-12-29 12:00:00+00:00",
+        "hours_left": 31.0,
+        "yes_token": "1188681150080420360917161740217531640828745098120490284139212339917751320576",
+        "no_token": "1188681150080420360917161740217531640828745098120490284139212339917751320577",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 63.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2026-12-30T08:00:00Z&hours=30",
+        "volume_num": 865.411214,
+        "liquidity_num": 2410.5037306,
+        "event_id": "1624487",
+        "event_slug": "highest-temperature-in-miami-on-december-29-2026",
+        "ask_price": 0.212
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 69.764,
+        "ecmwf_mean_f": 65.22680000000001,
+        "combined_mean_f": 66.9109708737864,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree",
+        "edge_pct": -5.53,
+        "ensemble_prob": 0.1567,
+        "ask_price": 0.212,
+        "gfs_mean_f": 69.8,
+        "ecmwf_mean_f": 65.2,
+        "combined_mean_f": 66.9,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.157 ask=0.212 edge=-5.5pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=31.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=69.8F ecmwf=65.2F diff=2.52C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,63.0] mean=66.9F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$954.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.157 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.212 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.126 min=0.030"
+          ]
+        ],
+        "shares": 94.3396,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
