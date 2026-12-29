@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2026-12-29T06:00:17Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the lowest temperature in New York City be 52\u00b0F or higher on December 29?",
+        "slug": "lowest-temperature-in-nyc-on-december-29-2026-52forhigher",
+        "market_id": "8068365",
+        "end_date": "2026-12-29T12:00:00Z",
+        "end_dt": "2026-12-29 12:00:00+00:00",
+        "hours_left": 6.0,
+        "yes_token": "1203972508374155730220490863955824361311546491572926255147436216457764014592",
+        "no_token": "1203972508374155730220490863955824361311546491572926255147436216457764014593",
+        "bucket_low_f": 52.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2026-12-30T08:00:00Z&hours=30",
+        "volume_num": 96.49,
+        "liquidity_num": 3155.32756,
+        "event_id": "1624491",
+        "event_slug": "lowest-temperature-in-nyc-on-december-29-2026",
+        "ask_price": 0.001
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 40.381999999999984,
+        "ecmwf_mean_f": 36.3128,
+        "combined_mean_f": 38.47388349514563,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.1,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.001,
+        "gfs_mean_f": 40.4,
+        "ecmwf_mean_f": 36.3,
+        "combined_mean_f": 38.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.001 edge=-0.1pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=6.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=40.4F ecmwf=36.3F diff=2.26C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[52.0,999.0] mean=38.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$0.00 max=$954.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.001 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 20000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
