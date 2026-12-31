@@ -1,0 +1,100 @@
+{
+  "scan_timestamp": "2026-12-31T19:30:16Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 1,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "San Francisco",
+        "station": "KSFO",
+        "question": "Will the highest temperature in San Francisco be 64\u00b0F or higher on January 2?",
+        "slug": "highest-temperature-in-san-francisco-on-january-2-2027-64forhigher",
+        "market_id": "8156111",
+        "end_date": "2027-01-02T12:00:00Z",
+        "end_dt": "2027-01-02 12:00:00+00:00",
+        "hours_left": 40.5,
+        "yes_token": "1207320650560446671013932981479502012167231117214666448466555299618791361024",
+        "no_token": "1207320650560446671013932981479502012167231117214666448466555299618791361025",
+        "bucket_low_f": 64.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=raw&date=2027-01-03T11:00:00Z&hours=30",
+        "volume_num": 9.6,
+        "liquidity_num": 804.65225,
+        "event_id": "1645894",
+        "event_slug": "highest-temperature-in-san-francisco-on-january-2-2027",
+        "ask_price": 0.056
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 54.294000000000004,
+        "ecmwf_mean_f": 55.903199999999984,
+        "combined_mean_f": 55.730679611650494,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "BET",
+        "reason": "NO-side: ask=0.056 > prob=0.000+thr (no_edge=5.6pt, cheap longshot)",
+        "edge_pct": 5.6,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.056,
+        "gfs_mean_f": 54.3,
+        "ecmwf_mean_f": 55.9,
+        "combined_mean_f": 55.7,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.056 edge=-5.6pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=40.5 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=54.3F ecmwf=55.9F diff=0.89C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[64.0,999.0] mean=55.7F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$100.00 max=$934.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            true,
+            "ask=0.056 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 105.9322,
+        "stake": 100.0,
+        "side": "NO",
+        "no_entry_price": 0.944,
+        "brain": null
+      }
+    }
+  ]
+}
