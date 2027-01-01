@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2027-01-01T05:00:20Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Houston",
+        "station": "KHOU",
+        "question": "Will the highest temperature in Houston be 84\u00b0F or higher on January 2?",
+        "slug": "highest-temperature-in-houston-on-january-2-2027-84forhigher",
+        "market_id": "8155057",
+        "end_date": "2027-01-02T12:00:00Z",
+        "end_dt": "2027-01-02 12:00:00+00:00",
+        "hours_left": 31.0,
+        "yes_token": "938379637832064360388132644387149570640446175186392886740108203157480278528",
+        "no_token": "938379637832064360388132644387149570640446175186392886740108203157480278529",
+        "bucket_low_f": 84.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KHOU&format=raw&date=2027-01-03T09:00:00Z&hours=30",
+        "volume_num": 94.132,
+        "liquidity_num": 822.329888,
+        "event_id": "1645477",
+        "event_slug": "highest-temperature-in-houston-on-january-2-2027",
+        "ask_price": 0.002
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 73.52799999999999,
+        "ecmwf_mean_f": 75.5932,
+        "combined_mean_f": 76.46660194174758,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, models_agree, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.2,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.002,
+        "gfs_mean_f": 73.5,
+        "ecmwf_mean_f": 75.6,
+        "combined_mean_f": 76.5,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.002 edge=-0.2pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=31.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=73.5F ecmwf=75.6F diff=1.15C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[84.0,999.0] mean=76.5F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$200.00 max=$914.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.002 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 10000.0,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
