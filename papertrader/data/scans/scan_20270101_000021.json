@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2027-01-01T00:00:21Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Seattle",
+        "station": "KSEA",
+        "question": "Will the highest temperature in Seattle be 35\u00b0F or below on January 1?",
+        "slug": "highest-temperature-in-seattle-on-january-1-2027-35forbelow",
+        "market_id": "8137662",
+        "end_date": "2027-01-01T12:00:00Z",
+        "end_dt": "2027-01-01 12:00:00+00:00",
+        "hours_left": 12.0,
+        "yes_token": "1356778726479202614924002173988940305819667006738120440106121748176386916352",
+        "no_token": "1356778726479202614924002173988940305819667006738120440106121748176386916353",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 35.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KSEA&format=raw&date=2027-01-02T11:00:00Z&hours=30",
+        "volume_num": 95.93,
+        "liquidity_num": 1812.27883,
+        "event_id": "1640838",
+        "event_slug": "highest-temperature-in-seattle-on-january-1-2027",
+        "ask_price": 0.006
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 43.59799999999999,
+        "ecmwf_mean_f": 44.383999999999986,
+        "combined_mean_f": 43.85203883495144,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -0.6,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.006,
+        "gfs_mean_f": 43.6,
+        "ecmwf_mean_f": 44.4,
+        "combined_mean_f": 43.9,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.006 edge=-0.6pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=12.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=43.6F ecmwf=44.4F diff=0.44C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,35.0] mean=43.9F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$200.00 max=$914.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.006 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 3333.3333,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
