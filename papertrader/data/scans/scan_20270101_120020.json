@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2027-01-01T12:00:20Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "Miami",
+        "station": "KMIA",
+        "question": "Will the highest temperature in Miami be 82\u00b0F or higher on January 3?",
+        "slug": "highest-temperature-in-miami-on-january-3-2027-82forhigher",
+        "market_id": "8169999",
+        "end_date": "2027-01-03T12:00:00Z",
+        "end_dt": "2027-01-03 12:00:00+00:00",
+        "hours_left": 48.0,
+        "yes_token": "1077831022076774099472279380452333137926100640056505052242543418216818936320",
+        "no_token": "1077831022076774099472279380452333137926100640056505052242543418216818936321",
+        "bucket_low_f": 82.0,
+        "bucket_high_f": 999.0,
+        "is_open_ended_low": false,
+        "is_open_ended_high": true,
+        "metric": "high",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KMIA&format=raw&date=2027-01-04T08:00:00Z&hours=30",
+        "volume_num": 89.352,
+        "liquidity_num": 443.03242,
+        "event_id": "1649701",
+        "event_slug": "highest-temperature-in-miami-on-january-3-2027",
+        "ask_price": 0.043
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 72.152,
+        "ecmwf_mean_f": 73.79479999999998,
+        "combined_mean_f": 74.30669902912616,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = edge_gte_threshold, min_ensemble_prob, min_ask_for_yes, nbm_member_consensus",
+        "edge_pct": -4.3,
+        "ensemble_prob": 0.0,
+        "ask_price": 0.043,
+        "gfs_mean_f": 72.2,
+        "ecmwf_mean_f": 73.8,
+        "combined_mean_f": 74.3,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            false,
+            "prob=0.000 ask=0.043 edge=-4.3pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=48.0 max=48"
+          ],
+          [
+            "models_agree",
+            true,
+            "gfs=72.2F ecmwf=73.8F diff=0.91C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[82.0,999.0] mean=74.3F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$200.00 max=$914.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            false,
+            "prob=0.000 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.043 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            false,
+            "raw_member_prob=0.000 min=0.030"
+          ]
+        ],
+        "shares": 465.1163,
+        "stake": 20.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
