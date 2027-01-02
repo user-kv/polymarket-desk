@@ -1,0 +1,99 @@
+{
+  "scan_timestamp": "2027-01-02T07:00:16Z",
+  "test_mode": false,
+  "markets_found": 1,
+  "markets_priced": 1,
+  "bets_placed": 0,
+  "near_misses": 0,
+  "results": [
+    {
+      "market": {
+        "city": "New York City",
+        "station": "KLGA",
+        "question": "Will the lowest temperature in New York City be 29\u00b0F or below on January 2?",
+        "slug": "lowest-temperature-in-nyc-on-january-2-2027-29forbelow",
+        "market_id": "8154854",
+        "end_date": "2027-01-02T12:00:00Z",
+        "end_dt": "2027-01-02 12:00:00+00:00",
+        "hours_left": 5.0,
+        "yes_token": "1249083426868651254932902172099612390825452499062233348017317859177036513280",
+        "no_token": "1249083426868651254932902172099612390825452499062233348017317859177036513281",
+        "bucket_low_f": -999.0,
+        "bucket_high_f": 29.0,
+        "is_open_ended_low": true,
+        "is_open_ended_high": false,
+        "metric": "low",
+        "display_unit": "f",
+        "resolution_source": "https://aviationweather.gov/api/data/metar?ids=KLGA&format=raw&date=2027-01-03T08:00:00Z&hours=30",
+        "volume_num": 9.99,
+        "liquidity_num": 225.8246,
+        "event_id": "1645436",
+        "event_slug": "lowest-temperature-in-nyc-on-january-2-2027",
+        "ask_price": 0.03
+      },
+      "forecast_summary": {
+        "gfs_mean_f": 35.077999999999996,
+        "ecmwf_mean_f": 28.234400000000004,
+        "combined_mean_f": 31.363883495145615,
+        "n_members": 206
+      },
+      "evaluation": {
+        "action": "SKIP",
+        "reason": "Skip: failed rules = models_agree, min_ask_for_yes",
+        "edge_pct": 29.0,
+        "ensemble_prob": 0.32,
+        "ask_price": 0.03,
+        "gfs_mean_f": 35.1,
+        "ecmwf_mean_f": 28.2,
+        "combined_mean_f": 31.4,
+        "n_members": 206,
+        "all_rules": [
+          [
+            "edge_gte_threshold",
+            true,
+            "prob=0.320 ask=0.030 edge=29.0pt threshold=5pt"
+          ],
+          [
+            "within_max_hours",
+            true,
+            "hours_left=5.0 max=48"
+          ],
+          [
+            "models_agree",
+            false,
+            "gfs=35.1F ecmwf=28.2F diff=3.80C (max 1.0C)"
+          ],
+          [
+            "outside_mean_buffer",
+            true,
+            "bucket=[-999.0,29.0] mean=31.4F buf\u00b12.0F"
+          ],
+          [
+            "bankroll_ok",
+            true,
+            "dup=False exposure=$200.00 max=$914.07 "
+          ],
+          [
+            "min_ensemble_prob",
+            true,
+            "prob=0.320 min=0.150"
+          ],
+          [
+            "min_ask_for_yes",
+            false,
+            "ask=0.030 min=0.050"
+          ],
+          [
+            "nbm_member_consensus",
+            true,
+            "raw_member_prob=0.320 min=0.030"
+          ]
+        ],
+        "shares": 3333.3333,
+        "stake": 100.0,
+        "side": "YES",
+        "brain": null
+      }
+    }
+  ]
+}
